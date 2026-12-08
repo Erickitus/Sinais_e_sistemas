@@ -1,0 +1,7 @@
+Projeto Final TI0116 -- parametros do grupo G08
+Arquivo: canal_G08.csv (uma amostra por linha)
+Taxa de amostragem fs = 48000 Hz
+Taxa de simbolos Rs = 1000 simbolos/s (BPSK, cosseno levantado, beta = 0.35)
+Portadoras (Hz): 5000, 6500, 8000, 9500, 11000
+SEU CANAL: canal 2, portadora fc = 6500 Hz
+Fase da sua portadora: phi = 1.797 rad
