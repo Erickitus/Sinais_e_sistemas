@@ -269,7 +269,11 @@ def main():
     fig.savefig("fig4_estudo_ordem.png", dpi=220)
     plt.close(fig)
 
-    print("\nTexto decodificado (uma linha):", textos_fir[0])
+    mensagem = textos_fir[0].strip()
+    print("\nTexto decodificado (uma linha):", mensagem)
+
+    with open("mensagem_G08.txt", "w", encoding="utf-8") as arquivo_mensagem:
+        arquivo_mensagem.write(mensagem + "\n")
 
 
 if __name__ == "__main__":
